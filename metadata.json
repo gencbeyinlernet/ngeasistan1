@@ -1,0 +1,5 @@
+{
+  "name": "Novarge Çağrı Asistanı",
+  "description": "An interactive, dual-pane mind map generator. Edit structure on the left using a nested accordion interface, and visualize it instantly as a dynamic D3.js mind map on the right. Powered by Gemini for automated structure generation.",
+  "requestFramePermissions": []
+}
